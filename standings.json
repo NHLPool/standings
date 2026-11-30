@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:06:33.717327+00:00",
+  "updatedAt": "2026-11-30T21:21:28.528037+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -36,6 +36,17 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
     },
     {
+      "abbrev": "OTT",
+      "name": "Ottawa Senators",
+      "points": 39,
+      "gamesPlayed": 29,
+      "wins": 18,
+      "losses": 8,
+      "otLosses": 3,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
+    },
+    {
       "abbrev": "NJD",
       "name": "New Jersey Devils",
       "points": 38,
@@ -45,17 +56,6 @@
       "otLosses": 0,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
-    },
-    {
-      "abbrev": "OTT",
-      "name": "Ottawa Senators",
-      "points": 37,
-      "gamesPlayed": 28,
-      "wins": 17,
-      "losses": 8,
-      "otLosses": 3,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
     },
     {
       "abbrev": "VGK",
@@ -91,17 +91,6 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
     },
     {
-      "abbrev": "NSH",
-      "name": "Nashville Predators",
-      "points": 34,
-      "gamesPlayed": 26,
-      "wins": 14,
-      "losses": 6,
-      "otLosses": 6,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
-    },
-    {
       "abbrev": "DAL",
       "name": "Dallas Stars",
       "points": 34,
@@ -111,6 +100,17 @@
       "otLosses": 2,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
+    },
+    {
+      "abbrev": "NSH",
+      "name": "Nashville Predators",
+      "points": 34,
+      "gamesPlayed": 27,
+      "wins": 14,
+      "losses": 7,
+      "otLosses": 6,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
     },
     {
       "abbrev": "BOS",
