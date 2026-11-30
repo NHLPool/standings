@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:05:19.893440+00:00",
+  "updatedAt": "2026-11-30T08:06:33.717327+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -113,6 +113,17 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
     },
     {
+      "abbrev": "BOS",
+      "name": "Boston Bruins",
+      "points": 33,
+      "gamesPlayed": 26,
+      "wins": 16,
+      "losses": 9,
+      "otLosses": 1,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
+    },
+    {
       "abbrev": "FLA",
       "name": "Florida Panthers",
       "points": 33,
@@ -144,17 +155,6 @@
       "otLosses": 4,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
-    },
-    {
-      "abbrev": "BOS",
-      "name": "Boston Bruins",
-      "points": 31,
-      "gamesPlayed": 25,
-      "wins": 15,
-      "losses": 9,
-      "otLosses": 1,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
     },
     {
       "abbrev": "NYI",
@@ -346,11 +346,11 @@
     {
       "abbrev": "VAN",
       "name": "Vancouver Canucks",
-      "points": 13,
-      "gamesPlayed": 28,
+      "points": 14,
+      "gamesPlayed": 29,
       "wins": 6,
       "losses": 21,
-      "otLosses": 1,
+      "otLosses": 2,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
     }
