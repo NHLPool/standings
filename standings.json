@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:03:08.409187+00:00",
+  "updatedAt": "2026-12-06T23:17:50.961763+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -212,6 +212,17 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
     },
     {
+      "abbrev": "SJS",
+      "name": "San Jose Sharks",
+      "points": 29,
+      "gamesPlayed": 33,
+      "wins": 13,
+      "losses": 17,
+      "otLosses": 3,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
+    },
+    {
       "abbrev": "WSH",
       "name": "Washington Capitals",
       "points": 28,
@@ -243,17 +254,6 @@
       "otLosses": 2,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
-    },
-    {
-      "abbrev": "SJS",
-      "name": "San Jose Sharks",
-      "points": 28,
-      "gamesPlayed": 32,
-      "wins": 13,
-      "losses": 17,
-      "otLosses": 2,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
     },
     {
       "abbrev": "TOR",
@@ -322,6 +322,17 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
     },
     {
+      "abbrev": "PIT",
+      "name": "Pittsburgh Penguins",
+      "points": 24,
+      "gamesPlayed": 30,
+      "wins": 11,
+      "losses": 17,
+      "otLosses": 2,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
+    },
+    {
       "abbrev": "DET",
       "name": "Detroit Red Wings",
       "points": 23,
@@ -331,17 +342,6 @@
       "otLosses": 3,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
-    },
-    {
-      "abbrev": "PIT",
-      "name": "Pittsburgh Penguins",
-      "points": 22,
-      "gamesPlayed": 29,
-      "wins": 10,
-      "losses": 17,
-      "otLosses": 2,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
     },
     {
       "abbrev": "VAN",
