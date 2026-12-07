@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:57:34.729449+00:00",
+  "updatedAt": "2026-12-07T21:48:55.785677+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -47,6 +47,17 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
     },
     {
+      "abbrev": "COL",
+      "name": "Colorado Avalanche",
+      "points": 43,
+      "gamesPlayed": 30,
+      "wins": 20,
+      "losses": 7,
+      "otLosses": 3,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
+    },
+    {
       "abbrev": "OTT",
       "name": "Ottawa Senators",
       "points": 43,
@@ -67,17 +78,6 @@
       "otLosses": 6,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
-    },
-    {
-      "abbrev": "COL",
-      "name": "Colorado Avalanche",
-      "points": 41,
-      "gamesPlayed": 29,
-      "wins": 19,
-      "losses": 7,
-      "otLosses": 3,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
     },
     {
       "abbrev": "DAL",
@@ -170,11 +170,11 @@
     {
       "abbrev": "NYI",
       "name": "New York Islanders",
-      "points": 33,
-      "gamesPlayed": 29,
+      "points": 34,
+      "gamesPlayed": 30,
       "wins": 14,
       "losses": 10,
-      "otLosses": 5,
+      "otLosses": 6,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
     },
