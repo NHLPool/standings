@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:39:49.950570+00:00",
+  "updatedAt": "2026-12-09T20:44:58.823128+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -201,6 +201,17 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
     },
     {
+      "abbrev": "SEA",
+      "name": "Seattle Kraken",
+      "points": 31,
+      "gamesPlayed": 29,
+      "wins": 14,
+      "losses": 12,
+      "otLosses": 3,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
+    },
+    {
       "abbrev": "BUF",
       "name": "Buffalo Sabres",
       "points": 31,
@@ -210,6 +221,17 @@
       "otLosses": 5,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
+    },
+    {
+      "abbrev": "SJS",
+      "name": "San Jose Sharks",
+      "points": 31,
+      "gamesPlayed": 34,
+      "wins": 14,
+      "losses": 17,
+      "otLosses": 3,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
     },
     {
       "abbrev": "WSH",
@@ -223,17 +245,6 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
     },
     {
-      "abbrev": "SEA",
-      "name": "Seattle Kraken",
-      "points": 30,
-      "gamesPlayed": 28,
-      "wins": 14,
-      "losses": 12,
-      "otLosses": 2,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
-    },
-    {
       "abbrev": "ANA",
       "name": "Anaheim Ducks",
       "points": 30,
@@ -243,17 +254,6 @@
       "otLosses": 2,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
-    },
-    {
-      "abbrev": "SJS",
-      "name": "San Jose Sharks",
-      "points": 29,
-      "gamesPlayed": 33,
-      "wins": 13,
-      "losses": 17,
-      "otLosses": 3,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
     },
     {
       "abbrev": "CGY",
