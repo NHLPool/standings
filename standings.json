@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-10T09:30:47.934952+00:00",
+  "updatedAt": "2026-12-11T03:21:53.420272+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
+    {
+      "abbrev": "EDM",
+      "name": "Edmonton Oilers",
+      "points": 50,
+      "gamesPlayed": 34,
+      "wins": 23,
+      "losses": 7,
+      "otLosses": 4,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
+    },
     {
       "abbrev": "CAR",
       "name": "Carolina Hurricanes",
@@ -28,30 +39,19 @@
       "abbrev": "MIN",
       "name": "Minnesota Wild",
       "points": 48,
-      "gamesPlayed": 33,
+      "gamesPlayed": 34,
       "wins": 21,
-      "losses": 6,
+      "losses": 7,
       "otLosses": 6,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg"
     },
     {
-      "abbrev": "EDM",
-      "name": "Edmonton Oilers",
-      "points": 48,
-      "gamesPlayed": 33,
-      "wins": 22,
-      "losses": 7,
-      "otLosses": 4,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
-    },
-    {
       "abbrev": "OTT",
       "name": "Ottawa Senators",
-      "points": 45,
-      "gamesPlayed": 33,
-      "wins": 21,
+      "points": 47,
+      "gamesPlayed": 34,
+      "wins": 22,
       "losses": 9,
       "otLosses": 3,
       "seasonId": 20262027,
@@ -61,9 +61,9 @@
       "abbrev": "VGK",
       "name": "Vegas Golden Knights",
       "points": 44,
-      "gamesPlayed": 32,
+      "gamesPlayed": 33,
       "wins": 19,
-      "losses": 7,
+      "losses": 8,
       "otLosses": 6,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
@@ -80,6 +80,17 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
     },
     {
+      "abbrev": "FLA",
+      "name": "Florida Panthers",
+      "points": 41,
+      "gamesPlayed": 32,
+      "wins": 19,
+      "losses": 10,
+      "otLosses": 3,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
+    },
+    {
       "abbrev": "DAL",
       "name": "Dallas Stars",
       "points": 40,
@@ -91,26 +102,26 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
     },
     {
-      "abbrev": "FLA",
-      "name": "Florida Panthers",
-      "points": 39,
-      "gamesPlayed": 31,
-      "wins": 18,
-      "losses": 10,
-      "otLosses": 3,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
-    },
-    {
       "abbrev": "TBL",
       "name": "Tampa Bay Lightning",
       "points": 37,
-      "gamesPlayed": 29,
+      "gamesPlayed": 30,
       "wins": 17,
-      "losses": 9,
+      "losses": 10,
       "otLosses": 3,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
+    },
+    {
+      "abbrev": "BOS",
+      "name": "Boston Bruins",
+      "points": 37,
+      "gamesPlayed": 30,
+      "wins": 18,
+      "losses": 11,
+      "otLosses": 1,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
     },
     {
       "abbrev": "STL",
@@ -135,15 +146,26 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
     },
     {
-      "abbrev": "BOS",
-      "name": "Boston Bruins",
-      "points": 35,
-      "gamesPlayed": 29,
-      "wins": 17,
-      "losses": 11,
-      "otLosses": 1,
+      "abbrev": "WPG",
+      "name": "Winnipeg Jets",
+      "points": 37,
+      "gamesPlayed": 34,
+      "wins": 16,
+      "losses": 13,
+      "otLosses": 5,
       "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
+      "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
+    },
+    {
+      "abbrev": "MTL",
+      "name": "Montr\u00e9al Canadiens",
+      "points": 36,
+      "gamesPlayed": 33,
+      "wins": 15,
+      "losses": 12,
+      "otLosses": 6,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
     },
     {
       "abbrev": "UTA",
@@ -157,34 +179,12 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
     },
     {
-      "abbrev": "MTL",
-      "name": "Montr\u00e9al Canadiens",
-      "points": 35,
-      "gamesPlayed": 32,
-      "wins": 15,
-      "losses": 12,
-      "otLosses": 5,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-    },
-    {
-      "abbrev": "WPG",
-      "name": "Winnipeg Jets",
-      "points": 35,
-      "gamesPlayed": 33,
-      "wins": 15,
-      "losses": 13,
-      "otLosses": 5,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
-    },
-    {
       "abbrev": "NYI",
       "name": "New York Islanders",
       "points": 34,
-      "gamesPlayed": 30,
+      "gamesPlayed": 31,
       "wins": 14,
-      "losses": 10,
+      "losses": 11,
       "otLosses": 6,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
@@ -201,6 +201,17 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
     },
     {
+      "abbrev": "ANA",
+      "name": "Anaheim Ducks",
+      "points": 32,
+      "gamesPlayed": 33,
+      "wins": 15,
+      "losses": 16,
+      "otLosses": 2,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
+    },
+    {
       "abbrev": "SEA",
       "name": "Seattle Kraken",
       "points": 31,
@@ -215,9 +226,9 @@
       "abbrev": "BUF",
       "name": "Buffalo Sabres",
       "points": 31,
-      "gamesPlayed": 30,
+      "gamesPlayed": 31,
       "wins": 13,
-      "losses": 12,
+      "losses": 13,
       "otLosses": 5,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
@@ -245,15 +256,26 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
     },
     {
-      "abbrev": "ANA",
-      "name": "Anaheim Ducks",
+      "abbrev": "CGY",
+      "name": "Calgary Flames",
       "points": 30,
-      "gamesPlayed": 32,
+      "gamesPlayed": 33,
       "wins": 14,
-      "losses": 16,
+      "losses": 17,
       "otLosses": 2,
       "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
+      "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
+    },
+    {
+      "abbrev": "CBJ",
+      "name": "Columbus Blue Jackets",
+      "points": 29,
+      "gamesPlayed": 29,
+      "wins": 14,
+      "losses": 14,
+      "otLosses": 1,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
     },
     {
       "abbrev": "LAK",
@@ -265,28 +287,6 @@
       "otLosses": 2,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
-    },
-    {
-      "abbrev": "CGY",
-      "name": "Calgary Flames",
-      "points": 28,
-      "gamesPlayed": 32,
-      "wins": 13,
-      "losses": 17,
-      "otLosses": 2,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
-    },
-    {
-      "abbrev": "CBJ",
-      "name": "Columbus Blue Jackets",
-      "points": 27,
-      "gamesPlayed": 28,
-      "wins": 13,
-      "losses": 14,
-      "otLosses": 1,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
     },
     {
       "abbrev": "TOR",
@@ -303,9 +303,9 @@
       "abbrev": "PIT",
       "name": "Pittsburgh Penguins",
       "points": 26,
-      "gamesPlayed": 31,
+      "gamesPlayed": 32,
       "wins": 12,
-      "losses": 17,
+      "losses": 18,
       "otLosses": 2,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
@@ -314,9 +314,9 @@
       "abbrev": "CHI",
       "name": "Chicago Blackhawks",
       "points": 26,
-      "gamesPlayed": 32,
+      "gamesPlayed": 33,
       "wins": 12,
-      "losses": 18,
+      "losses": 19,
       "otLosses": 2,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
