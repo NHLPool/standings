@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:21:53.420272+00:00",
+  "updatedAt": "2026-12-11T20:46:42.869614+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -102,6 +102,17 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
     },
     {
+      "abbrev": "NSH",
+      "name": "Nashville Predators",
+      "points": 39,
+      "gamesPlayed": 32,
+      "wins": 16,
+      "losses": 9,
+      "otLosses": 7,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
+    },
+    {
       "abbrev": "TBL",
       "name": "Tampa Bay Lightning",
       "points": 37,
@@ -127,23 +138,23 @@
       "abbrev": "STL",
       "name": "St. Louis Blues",
       "points": 37,
-      "gamesPlayed": 31,
+      "gamesPlayed": 32,
       "wins": 17,
-      "losses": 11,
+      "losses": 12,
       "otLosses": 3,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
     },
     {
-      "abbrev": "NSH",
-      "name": "Nashville Predators",
+      "abbrev": "UTA",
+      "name": "Utah Mammoth",
       "points": 37,
-      "gamesPlayed": 31,
-      "wins": 15,
-      "losses": 9,
-      "otLosses": 7,
+      "gamesPlayed": 33,
+      "wins": 17,
+      "losses": 13,
+      "otLosses": 3,
       "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
+      "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
     },
     {
       "abbrev": "WPG",
@@ -168,17 +179,6 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
     },
     {
-      "abbrev": "UTA",
-      "name": "Utah Mammoth",
-      "points": 35,
-      "gamesPlayed": 32,
-      "wins": 16,
-      "losses": 13,
-      "otLosses": 3,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
-    },
-    {
       "abbrev": "NYI",
       "name": "New York Islanders",
       "points": 34,
@@ -188,6 +188,17 @@
       "otLosses": 6,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
+    },
+    {
+      "abbrev": "WSH",
+      "name": "Washington Capitals",
+      "points": 32,
+      "gamesPlayed": 29,
+      "wins": 16,
+      "losses": 13,
+      "otLosses": 0,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
     },
     {
       "abbrev": "NYR",
@@ -215,9 +226,9 @@
       "abbrev": "SEA",
       "name": "Seattle Kraken",
       "points": 31,
-      "gamesPlayed": 29,
+      "gamesPlayed": 30,
       "wins": 14,
-      "losses": 12,
+      "losses": 13,
       "otLosses": 3,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
@@ -243,17 +254,6 @@
       "otLosses": 3,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-    },
-    {
-      "abbrev": "WSH",
-      "name": "Washington Capitals",
-      "points": 30,
-      "gamesPlayed": 28,
-      "wins": 15,
-      "losses": 13,
-      "otLosses": 0,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
     },
     {
       "abbrev": "CGY",
@@ -347,9 +347,9 @@
       "abbrev": "VAN",
       "name": "Vancouver Canucks",
       "points": 14,
-      "gamesPlayed": 33,
+      "gamesPlayed": 34,
       "wins": 6,
-      "losses": 25,
+      "losses": 26,
       "otLosses": 2,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
