@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-11T20:46:42.869614+00:00",
+  "updatedAt": "2026-12-12T11:01:10.401790+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
+    {
+      "abbrev": "CAR",
+      "name": "Carolina Hurricanes",
+      "points": 51,
+      "gamesPlayed": 31,
+      "wins": 24,
+      "losses": 4,
+      "otLosses": 3,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
+    },
     {
       "abbrev": "EDM",
       "name": "Edmonton Oilers",
@@ -12,17 +23,6 @@
       "otLosses": 4,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
-    },
-    {
-      "abbrev": "CAR",
-      "name": "Carolina Hurricanes",
-      "points": 49,
-      "gamesPlayed": 30,
-      "wins": 23,
-      "losses": 4,
-      "otLosses": 3,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
     },
     {
       "abbrev": "NJD",
@@ -181,13 +181,35 @@
     {
       "abbrev": "NYI",
       "name": "New York Islanders",
-      "points": 34,
-      "gamesPlayed": 31,
+      "points": 35,
+      "gamesPlayed": 32,
       "wins": 14,
       "losses": 11,
-      "otLosses": 6,
+      "otLosses": 7,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
+    },
+    {
+      "abbrev": "NYR",
+      "name": "New York Rangers",
+      "points": 34,
+      "gamesPlayed": 32,
+      "wins": 16,
+      "losses": 14,
+      "otLosses": 2,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
+    },
+    {
+      "abbrev": "SJS",
+      "name": "San Jose Sharks",
+      "points": 33,
+      "gamesPlayed": 36,
+      "wins": 15,
+      "losses": 18,
+      "otLosses": 3,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
     },
     {
       "abbrev": "WSH",
@@ -199,17 +221,6 @@
       "otLosses": 0,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-    },
-    {
-      "abbrev": "NYR",
-      "name": "New York Rangers",
-      "points": 32,
-      "gamesPlayed": 31,
-      "wins": 15,
-      "losses": 14,
-      "otLosses": 2,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
     },
     {
       "abbrev": "ANA",
@@ -245,23 +256,12 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
     },
     {
-      "abbrev": "SJS",
-      "name": "San Jose Sharks",
-      "points": 31,
-      "gamesPlayed": 35,
-      "wins": 14,
-      "losses": 18,
-      "otLosses": 3,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-    },
-    {
       "abbrev": "CGY",
       "name": "Calgary Flames",
       "points": 30,
-      "gamesPlayed": 33,
+      "gamesPlayed": 34,
       "wins": 14,
-      "losses": 17,
+      "losses": 18,
       "otLosses": 2,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
@@ -281,12 +281,23 @@
       "abbrev": "LAK",
       "name": "Los Angeles Kings",
       "points": 28,
-      "gamesPlayed": 28,
+      "gamesPlayed": 29,
       "wins": 13,
-      "losses": 13,
+      "losses": 14,
       "otLosses": 2,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
+    },
+    {
+      "abbrev": "PHI",
+      "name": "Philadelphia Flyers",
+      "points": 28,
+      "gamesPlayed": 34,
+      "wins": 11,
+      "losses": 17,
+      "otLosses": 6,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
     },
     {
       "abbrev": "TOR",
@@ -322,24 +333,13 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
     },
     {
-      "abbrev": "PHI",
-      "name": "Philadelphia Flyers",
-      "points": 26,
-      "gamesPlayed": 33,
-      "wins": 10,
-      "losses": 17,
-      "otLosses": 6,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
-    },
-    {
       "abbrev": "DET",
       "name": "Detroit Red Wings",
-      "points": 23,
-      "gamesPlayed": 30,
+      "points": 24,
+      "gamesPlayed": 31,
       "wins": 10,
       "losses": 17,
-      "otLosses": 3,
+      "otLosses": 4,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
     },
