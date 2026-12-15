@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:46:46.800215+00:00",
+  "updatedAt": "2026-12-15T04:59:34.036485+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -17,9 +17,9 @@
       "abbrev": "EDM",
       "name": "Edmonton Oilers",
       "points": 52,
-      "gamesPlayed": 35,
+      "gamesPlayed": 36,
       "wins": 24,
-      "losses": 7,
+      "losses": 8,
       "otLosses": 4,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
@@ -49,11 +49,11 @@
     {
       "abbrev": "OTT",
       "name": "Ottawa Senators",
-      "points": 48,
-      "gamesPlayed": 35,
+      "points": 49,
+      "gamesPlayed": 36,
       "wins": 22,
       "losses": 9,
-      "otLosses": 4,
+      "otLosses": 5,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
     },
@@ -71,22 +71,22 @@
     {
       "abbrev": "COL",
       "name": "Colorado Avalanche",
-      "points": 43,
-      "gamesPlayed": 32,
+      "points": 44,
+      "gamesPlayed": 33,
       "wins": 20,
       "losses": 9,
-      "otLosses": 3,
+      "otLosses": 4,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
     },
     {
       "abbrev": "FLA",
       "name": "Florida Panthers",
-      "points": 43,
-      "gamesPlayed": 33,
+      "points": 44,
+      "gamesPlayed": 34,
       "wins": 20,
       "losses": 10,
-      "otLosses": 3,
+      "otLosses": 4,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
     },
@@ -113,6 +113,17 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
     },
     {
+      "abbrev": "UTA",
+      "name": "Utah Mammoth",
+      "points": 41,
+      "gamesPlayed": 35,
+      "wins": 19,
+      "losses": 13,
+      "otLosses": 3,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
+    },
+    {
       "abbrev": "TBL",
       "name": "Tampa Bay Lightning",
       "points": 40,
@@ -124,22 +135,11 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
     },
     {
-      "abbrev": "UTA",
-      "name": "Utah Mammoth",
-      "points": 39,
-      "gamesPlayed": 34,
-      "wins": 18,
-      "losses": 13,
-      "otLosses": 3,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
-    },
-    {
       "abbrev": "MTL",
       "name": "Montr\u00e9al Canadiens",
-      "points": 38,
-      "gamesPlayed": 34,
-      "wins": 16,
+      "points": 40,
+      "gamesPlayed": 35,
+      "wins": 17,
       "losses": 12,
       "otLosses": 6,
       "seasonId": 20262027,
@@ -201,6 +201,17 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
     },
     {
+      "abbrev": "BUF",
+      "name": "Buffalo Sabres",
+      "points": 35,
+      "gamesPlayed": 33,
+      "wins": 15,
+      "losses": 13,
+      "otLosses": 5,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
+    },
+    {
       "abbrev": "ANA",
       "name": "Anaheim Ducks",
       "points": 35,
@@ -221,17 +232,6 @@
       "otLosses": 0,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-    },
-    {
-      "abbrev": "BUF",
-      "name": "Buffalo Sabres",
-      "points": 33,
-      "gamesPlayed": 32,
-      "wins": 14,
-      "losses": 13,
-      "otLosses": 5,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
     },
     {
       "abbrev": "SJS",
@@ -265,6 +265,17 @@
       "otLosses": 2,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
+    },
+    {
+      "abbrev": "PHI",
+      "name": "Philadelphia Flyers",
+      "points": 30,
+      "gamesPlayed": 35,
+      "wins": 12,
+      "losses": 17,
+      "otLosses": 6,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
     },
     {
       "abbrev": "CBJ",
@@ -309,17 +320,6 @@
       "otLosses": 2,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
-    },
-    {
-      "abbrev": "PHI",
-      "name": "Philadelphia Flyers",
-      "points": 28,
-      "gamesPlayed": 34,
-      "wins": 11,
-      "losses": 17,
-      "otLosses": 6,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
     },
     {
       "abbrev": "CHI",
