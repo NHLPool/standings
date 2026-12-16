@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:59:34.036485+00:00",
+  "updatedAt": "2026-12-16T01:05:17.605018+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -223,6 +223,17 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
     },
     {
+      "abbrev": "SJS",
+      "name": "San Jose Sharks",
+      "points": 35,
+      "gamesPlayed": 37,
+      "wins": 16,
+      "losses": 18,
+      "otLosses": 3,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
+    },
+    {
       "abbrev": "WSH",
       "name": "Washington Capitals",
       "points": 34,
@@ -232,17 +243,6 @@
       "otLosses": 0,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-    },
-    {
-      "abbrev": "SJS",
-      "name": "San Jose Sharks",
-      "points": 33,
-      "gamesPlayed": 36,
-      "wins": 15,
-      "losses": 18,
-      "otLosses": 3,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
     },
     {
       "abbrev": "SEA",
@@ -347,9 +347,9 @@
       "abbrev": "VAN",
       "name": "Vancouver Canucks",
       "points": 16,
-      "gamesPlayed": 35,
+      "gamesPlayed": 36,
       "wins": 7,
-      "losses": 26,
+      "losses": 27,
       "otLosses": 2,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
