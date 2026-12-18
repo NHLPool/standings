@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:51:09.349308+00:00",
+  "updatedAt": "2026-12-18T22:44:02.022193+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -50,9 +50,9 @@
       "abbrev": "OTT",
       "name": "Ottawa Senators",
       "points": 49,
-      "gamesPlayed": 36,
+      "gamesPlayed": 37,
       "wins": 22,
-      "losses": 9,
+      "losses": 10,
       "otLosses": 5,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
@@ -335,9 +335,9 @@
     {
       "abbrev": "CHI",
       "name": "Chicago Blackhawks",
-      "points": 26,
-      "gamesPlayed": 34,
-      "wins": 12,
+      "points": 28,
+      "gamesPlayed": 35,
+      "wins": 13,
       "losses": 20,
       "otLosses": 2,
       "seasonId": 20262027,
