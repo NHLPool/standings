@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:18:38.703781+00:00",
+  "updatedAt": "2026-12-20T22:19:02.971340+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -168,17 +168,6 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
     },
     {
-      "abbrev": "BOS",
-      "name": "Boston Bruins",
-      "points": 39,
-      "gamesPlayed": 35,
-      "wins": 19,
-      "losses": 15,
-      "otLosses": 1,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
-    },
-    {
       "abbrev": "BUF",
       "name": "Buffalo Sabres",
       "points": 39,
@@ -199,6 +188,17 @@
       "otLosses": 7,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
+    },
+    {
+      "abbrev": "BOS",
+      "name": "Boston Bruins",
+      "points": 39,
+      "gamesPlayed": 36,
+      "wins": 19,
+      "losses": 16,
+      "otLosses": 1,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
     },
     {
       "abbrev": "SJS",
@@ -258,9 +258,9 @@
     {
       "abbrev": "PHI",
       "name": "Philadelphia Flyers",
-      "points": 34,
-      "gamesPlayed": 37,
-      "wins": 14,
+      "points": 36,
+      "gamesPlayed": 38,
+      "wins": 15,
       "losses": 17,
       "otLosses": 6,
       "seasonId": 20262027,
