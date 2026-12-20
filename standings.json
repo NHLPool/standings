@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:03:59.839058+00:00",
+  "updatedAt": "2026-12-20T00:53:43.040520+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -12,6 +12,17 @@
       "otLosses": 3,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
+    },
+    {
+      "abbrev": "EDM",
+      "name": "Edmonton Oilers",
+      "points": 56,
+      "gamesPlayed": 38,
+      "wins": 26,
+      "losses": 8,
+      "otLosses": 4,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
     },
     {
       "abbrev": "NJD",
@@ -34,17 +45,6 @@
       "otLosses": 6,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg"
-    },
-    {
-      "abbrev": "EDM",
-      "name": "Edmonton Oilers",
-      "points": 54,
-      "gamesPlayed": 37,
-      "wins": 25,
-      "losses": 8,
-      "otLosses": 4,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
     },
     {
       "abbrev": "OTT",
@@ -93,11 +93,11 @@
     {
       "abbrev": "UTA",
       "name": "Utah Mammoth",
-      "points": 44,
-      "gamesPlayed": 37,
+      "points": 45,
+      "gamesPlayed": 38,
       "wins": 20,
       "losses": 13,
-      "otLosses": 4,
+      "otLosses": 5,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
     },
