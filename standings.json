@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:56:59.339466+00:00",
+  "updatedAt": "2026-12-29T02:21:26.128382+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -27,9 +27,9 @@
     {
       "abbrev": "MIN",
       "name": "Minnesota Wild",
-      "points": 55,
-      "gamesPlayed": 40,
-      "wins": 24,
+      "points": 57,
+      "gamesPlayed": 41,
+      "wins": 25,
       "losses": 9,
       "otLosses": 7,
       "seasonId": 20262027,
@@ -60,11 +60,11 @@
     {
       "abbrev": "VGK",
       "name": "Vegas Golden Knights",
-      "points": 50,
-      "gamesPlayed": 39,
+      "points": 51,
+      "gamesPlayed": 40,
       "wins": 20,
       "losses": 9,
-      "otLosses": 10,
+      "otLosses": 11,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
     },
