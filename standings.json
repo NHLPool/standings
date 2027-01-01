@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:41:58.497843+00:00",
+  "updatedAt": "2027-01-01T22:41:29.185463+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -60,13 +60,24 @@
     {
       "abbrev": "FLA",
       "name": "Florida Panthers",
-      "points": 53,
-      "gamesPlayed": 40,
+      "points": 54,
+      "gamesPlayed": 41,
       "wins": 24,
       "losses": 11,
-      "otLosses": 5,
+      "otLosses": 6,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
+    },
+    {
+      "abbrev": "NSH",
+      "name": "Nashville Predators",
+      "points": 53,
+      "gamesPlayed": 41,
+      "wins": 22,
+      "losses": 10,
+      "otLosses": 9,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
     },
     {
       "abbrev": "VGK",
@@ -89,17 +100,6 @@
       "otLosses": 5,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
-    },
-    {
-      "abbrev": "NSH",
-      "name": "Nashville Predators",
-      "points": 51,
-      "gamesPlayed": 40,
-      "wins": 21,
-      "losses": 10,
-      "otLosses": 9,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
     },
     {
       "abbrev": "MTL",
